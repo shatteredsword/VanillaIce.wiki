@@ -77,6 +77,4 @@ added bin/forge-version.txt for easier internal version control
 added changelog.txt to keep track of version history  
   
 v1.1  
->>+New Features  
 Added Optifine 1.9.0_HD_U_B1 by sp614x  
-  
